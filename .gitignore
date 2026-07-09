@@ -1,0 +1,49 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Generated output folders
+output/
+runs/
+violations/
+
+# Input videos / test media
+input/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Debug images
+debug_*.jpg
+debug_*.png
+
+# Model weights / binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+ffmpeg.exe
+
+# Datasets
+dataset/
+datasets/
+Motorcycle Helmet Detection*/
